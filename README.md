@@ -1,7 +1,3 @@
-# Websites
-
-Personal blog at [petchblog.net](https://www.petchblog.net)
-
 # Repositories
 
 [League of Legends app with Go, Spring and React](https://github.com/kiart-tantasi/league-of-legends-app)
